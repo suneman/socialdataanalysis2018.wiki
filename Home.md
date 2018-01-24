@@ -17,7 +17,3 @@ We begin the lecture by introducing the point and methodology of the class. The 
 
 In the second part, we get started on learning `D3.js`. D3 requires knowledge of (javascript) so we'll take it slow. But the good news is that D3 is amazing and not that difficult once you wrap your head around it. You can also see the file here on [github](), but the videos won't display properly
   - Reading: *Interactive Data Visualization* Chapter 1-5
-
-
-.
-  - Reading: 
