@@ -16,4 +16,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
 We begin the lecture by introducing the point and methodology of the class. The goal here
 
 In the second part, we get started on learning `D3.js`. D3 requires knowledge of (javascript) so we'll take it slow. But the good news is that D3 is amazing and not that difficult once you wrap your head around it. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week1.ipynb), but the videos won't display properly
-  - Reading: *Interactive Data Visualization* Chapter 1-5
+  - Reading: *Interactive Data Visualization, 2nd edition* Chapter 1-5
