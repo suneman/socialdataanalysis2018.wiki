@@ -1,8 +1,7 @@
-## Main book
+
 
 *Title*: Interactive Data Visualization for the Web. **2nd Edition**.
-*Publisher*: O'Reilly
-*Author*: Scott Murray
-
+* *Publisher*: O'Reilly
+* *Author*: Scott Murray
 * The book "homepage": http://alignedleft.com/work/d3-book-2e
 * The book github-page: https://github.com/alignedleft/d3-book (which has code-examples, etc)
