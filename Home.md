@@ -11,6 +11,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
+* [Week 3: Scales, Axes, and more](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week3.ipynb). We read more of the book, watch a lecture on the components that go into making a visualization, and finally try and text our newfangled skills on reproducing a real-world website (making it our own in the process). You can also see the week's lecture here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week3.ipynb), but the videos won't display properly.
+  - Reading: *Interactive Data Visualization, 2nd edition* Chapter 7,8,9.
+
 * [Week 2: Plotting simple data](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week2.ipynb). This week we start with lectures - learn something about data visualization (so we go beyond javascript). We also keep working with the book and generate our own first plots. You can also see the week's lecture here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week2.ipynb), but the videos won't display properly
   - Reading 1: *Interactive Data Visualization, 2nd edition* Chapter 6.
   - Reading 2: *Data Analysis with Open Source Tools*. Chapter 1 (you can get the text [here](https://www.dropbox.com/s/jbxxmj9xls3mdyn/DAOST_chapter1.pdf?dl=0)). 
