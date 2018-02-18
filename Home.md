@@ -11,6 +11,10 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
+* [Week 4: Interactivity and Paths](). A nice little selection of topics today. In terms of theory, we look at exploratory data analysis for two variables, we then segue into a discussion of explanatory data analysis. Then we'll ready about interactivity and paths in IDV and finally we'll practice our new skills.
+ - Reading 1. *Data Analysis with Open Source Tools*. Chapter 3. Get it [here](https://www.dropbox.com/s/dgdmmaywqkk0jzq/DAOST_chapter3.pdf?dl=0)
+ - Reading 2. *Interactive Data Visualization, 2nd edition* Chapter 10,11.
+
 * [Week 3: Scales, Axes, and more](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week3.ipynb). We read more of the book, watch a lecture on the components that go into making a visualization, and finally try and text our newfangled skills on reproducing a real-world website (making it our own in the process). You can also see the week's lecture here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week3.ipynb), but the videos won't display properly.
   - Reading: *Interactive Data Visualization, 2nd edition* Chapter 7,8,9.
 
