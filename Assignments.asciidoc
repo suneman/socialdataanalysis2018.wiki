@@ -31,13 +31,17 @@ We will be grading a single `.html` file. Some instructions for creating that pa
 * Set up the entire assignment on a single page, 
 * Style it nicely using `css` that you like
 * Separate each "Part" of the exercise using `h2` tags
+* ***If you have dependencies (D3 lib, style-sheet, external JS code, etc), put everything in a `.zip`-file and hand in that file***.
+
+More important notes
+
 * Remember that the handin should be anonymous, so don't include your name and student ID.
 * To help us navigate the work, it's a good idea to repeat the question you're answering.
 * Try to control the length of your writing. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
 * Format your plots properly. Axes must be labeled, make sure there's text explaining the figure
 * Make sure that you use references when they're needed and follow academic standards.
-* Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc unless I specifically ask for that) - if you make an observation, support it with data.
+* Be precise, write in objective language (avoid: "I think ...", "In my opinion ...", etc unless I specifically ask for that) - if you make an observation, support it with data.
 
 The assignment should be uploaded via **http://peergrade.io/** (you can find the info for setting up your class account on Aula. All people in the group will need to register).
 
