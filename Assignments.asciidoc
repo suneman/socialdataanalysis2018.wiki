@@ -31,9 +31,9 @@ We will be grading a single `.html` file. Some instructions for creating that pa
 * Set up the entire assignment on a single page, 
 * Style it nicely using `css` that you like
 * Separate each "Part" of the exercise using `h2` tags
-* ***If you have dependencies (D3 lib, style-sheet, external JS code, etc), put everything in a `.zip`-file and hand in that file***.
+* ***If you have dependencies*** (e.g. a D3 library, style-sheet, external JS code, etc), put everything in a `.zip`-file and hand in the zip with everything. (Maybe even check that it runs on another computer).
 
-More important notes
+More notes
 
 * Remember that the handin should be anonymous, so don't include your name and student ID.
 * To help us navigate the work, it's a good idea to repeat the question you're answering.
@@ -47,4 +47,4 @@ The assignment should be uploaded via **http://peergrade.io/** (you can find the
 
 ### For the Delivery:
   * Give the file any name, e.g. `index.html`. We will view your work on a local webserver. 
-  * Double check that your file works correctly once you've uploaded it to http://peergrade.io/. Remember that you'll be annoyed to get bad evaluations because no-one could get your code to run on their localhost.
+  * Once again: **Double check** that your file works correctly once you've uploaded it to http://peergrade.io/. Remember that you'll be annoyed to get bad evaluations because no-one could get your code to run on their localhost.
