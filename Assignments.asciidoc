@@ -42,5 +42,6 @@ We will be grading a single `.html` file. Some instructions for creating that pa
 it should be uploaded via http://peergrade.io/ (you can find the info for setting up your class account on Aula. All people in the group will need to register).
 
 * For the delivery:
+
   * Give the file any name, e.g. `index.html`. We will view your work on a local webserver. 
   * Double check that your file works correctly once you've uploaded it to [http://peergrade.io/](http://peergrade.io/). Remember that you'll be annoyed to get bad evaluations because no-one could get your code to run on their localhost.
