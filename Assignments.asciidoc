@@ -26,7 +26,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 ### Formalia Regarding Assignment 1
 
-We will be grading a single `.html` file. Some instructions for creating that page
+We will be grading a single `.html` file (which we will view on localhost - it does not need to be online). Some instructions for creating that page
 
 * Set up the entire assignment on a single page, 
 * Style it nicely using `css` that you like
