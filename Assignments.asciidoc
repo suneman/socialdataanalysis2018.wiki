@@ -39,7 +39,7 @@ We will be grading a single `.html` file. Some instructions for creating that pa
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc unless I specifically ask for that) - if you make an observation, support it with data.
 
-it should be uploaded via http://peergrade.io/ (you can find the info for setting up your class account on Aula. All people in the group will need to register).
+The assignment should be uploaded via **http://peergrade.io/** (you can find the info for setting up your class account on Aula. All people in the group will need to register).
 
 ### For the Delivery:
   * Give the file any name, e.g. `index.html`. We will view your work on a local webserver. 
