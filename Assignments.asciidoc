@@ -43,4 +43,4 @@ it should be uploaded via http://peergrade.io/ (you can find the info for settin
 
 ### For the Delivery:
   * Give the file any name, e.g. `index.html`. We will view your work on a local webserver. 
-  * Double check that your file works correctly once you've uploaded it to [http://peergrade.io/](http://peergrade.io/). Remember that you'll be annoyed to get bad evaluations because no-one could get your code to run on their localhost.
+  * Double check that your file works correctly once you've uploaded it to http://peergrade.io/. Remember that you'll be annoyed to get bad evaluations because no-one could get your code to run on their localhost.
