@@ -11,7 +11,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
-[Week 5: A bigger project begins](). Today, we begin to work on a bigger project of visualizing crime-data for NYC. But there's other work to get through also: We'll learn about peer grading, how to make not-bad visualizations in the lectures and read about selections as well as aggregations. Finally, we'll get started with the visualizations. 
+[Week 5: A bigger project begins](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week5.ipynb). Today, we begin to work on a bigger project of visualizing crime-data for NYC. But there's other work to get through also: We'll learn about peer grading, how to make not-bad visualizations in the lectures and read about selections as well as aggregations. Finally, we'll get started with the visualizations. 
  - Reading. *Interactive Data Visualization, 2nd edition* Chapter 12,13.
 
 [Week 4: Interactivity and Paths](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week4.ipynb). A nice little selection of topics today. In terms of theory, we look at exploratory data analysis for two variables, we then segue into a discussion of explanatory data analysis. Then we'll ready about interactivity and paths in IDV and finally we'll practice our new skills.
