@@ -11,6 +11,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
+[Week 5: A bigger project begins](). Today, we begin to work on a bigger project of visualizing crime-data for NYC. But there's other work to get through also: We'll learn about peer grading, how to make not-bad visualizations in the lectures and read about selections as well as aggregations. Finally, we'll get started with the visualizations. 
+ - Reading. *Interactive Data Visualization, 2nd edition* Chapter 12,13.
+
 [Week 4: Interactivity and Paths](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week4.ipynb). A nice little selection of topics today. In terms of theory, we look at exploratory data analysis for two variables, we then segue into a discussion of explanatory data analysis. Then we'll ready about interactivity and paths in IDV and finally we'll practice our new skills.
  - Reading 1. *Data Analysis with Open Source Tools*. Chapter 3. Get it [here](https://www.dropbox.com/s/dgdmmaywqkk0jzq/DAOST_chapter3.pdf?dl=0)
  - Reading 2. *Interactive Data Visualization, 2nd edition* Chapter 10,11.
@@ -24,4 +27,3 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Week 1: Introduction](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week1.ipynb). This week is all about getting started. This year (unlike previous years), we start with visualization. We begin the lecture by introducing the point and methodology of the class. In the second part, we get started on learning how to use `D3.js`. D3 requires knowledge of javascript so we'll take it slow. But the good news is that D3/javascript is amazing and not that difficult once you wrap your head around it. You can also see the week's lecture here on [github](https://github.com/suneman/socialdataanalysis2018/blob/master/lectures/Week1.ipynb), but the videos won't display properly
   - Reading: *Interactive Data Visualization, 2nd edition* Chapter 1-5.
-
