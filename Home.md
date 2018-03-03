@@ -11,7 +11,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
-[Week 5: Fun with geodata](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week6.ipynb). Today it's all about hard work. We'll create an interactive geo-data visualization. 
+[Week 5: Fun with geodata](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week6.ipynb). Today it's all about the hard work. We'll read about visualizing geodata, and then create an interactive geo-data visualization (which will have fun with D3's `brush`.). 
  - Reading. *Interactive Data Visualization, 2nd edition* Chapter 14.
 
 [Week 5: A bigger project begins](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week5.ipynb). Today, we begin to work on a bigger project of visualizing crime-data for NYC. But there's other work to get through also: We'll learn about peer grading, how to make not-bad visualizations in the lectures and read about selections as well as aggregations. Finally, we'll get started with the visualizations. 
