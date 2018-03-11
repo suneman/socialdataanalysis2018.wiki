@@ -11,6 +11,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
+[Week 7: NYC Crime data visualization continued](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week7.ipynb). Today I give a little IRL talk, we read a paper (the last bit on viz theory), and we work hard on tweaking last weeks viz to show long-term time developments of murders in NYC. 
+ - Reading. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf). By Edward Segel and Jeffrey Heer
+
 [Week 6: Fun with geodata](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week6.ipynb). Today it's all about the hard work. We'll read about visualizing geodata, and then create an interactive geo-data visualization (which will have fun with D3's `brush` functionality). 
  - Reading. *Interactive Data Visualization, 2nd edition* Chapter 14.
 
