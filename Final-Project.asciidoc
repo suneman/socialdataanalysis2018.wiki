@@ -16,7 +16,7 @@ The point of the Project Assignments is to try out the skills you've learned in 
 
 * [New York City](https://nycopendata.socrata.com)
 * [San Francisco](https://data.sfgov.org)
-* [Copenhagen](http://data.kk.dk)
+* [Copenhagen](http://data.kk.dk). Better https://portal.opendata.dk
 * [Melbourne](https://data.melbourne.vic.gov.au)
 * [Helsinki](http://www.hri.fi/en/)
 * And there are many more awesome data sets out there.
