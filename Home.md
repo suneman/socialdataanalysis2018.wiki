@@ -11,6 +11,11 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Exercises**
 
+[Week 8: Data analysis primer (and some important reading)](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week8.ipynb). If you already know Python, this is an easy week. (You can get started on the final project and work on Assignment 2).
+The only real content that everyone needs to focus on is finishing up Narrative Visualization: Telling Stories with Data and answering a few questions. This article is key to the new version of the final project, so make sure you read it carefully. If you're still feeling that you need some support with respect to the data analysis part of the class, we're going to try and get you all set up with data analyis in Python. 
+ - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 4-5. 
+
+
 [Week 7: NYC Crime data visualization continued](https://nbviewer.jupyter.org/github/suneman/socialdataanalysis2018/blob/master/lectures/Week7.ipynb). Today I give a little IRL talk, we read a paper (the last bit on viz theory), and we work hard on tweaking last weeks viz to show long-term time developments of murders in NYC. 
  - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. 
 
