@@ -40,7 +40,7 @@ The first part of the final project is a 3 minute movie, which should explain th
   - Why is that genre right for telling the story you want to communicate with the data
 * An outline on the elements you'll need to get to your goal. 
 * The implementation plan. 
-* A walk-through of your preliminary data-analysis, addressing
+* A walk-through of your _exploratory_ data-analysis, addressing
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
   - What are other properties? (What is the date range? Is is it geo-data?, then a quick plot of locations, etc.)
 
@@ -76,9 +76,13 @@ Here are some requirements
 
 For hosting, I recommend you use whatever you've already set up during the exercises.
 
-##### More on the explainer notebook
+##### More on the explainer page
 
-The notebook should contain your analysis and code. Please structure it into the following 5 sections
+Think of the page as a [directors commentary](https://en.wikipedia.org/wiki/Audio_commentary) to the data story. 
+
+The page should be in black and white, with sections separated by `h2` tags.
+
+Please structure it into the following sections
 
 1. Motivation 
   - What is your dataset? 
@@ -86,11 +90,10 @@ The notebook should contain your analysis and code. Please structure it into the
   - What was your goal for the end user's experience? 
 2. Basic stats. Let's understand the dataset better
   - Write about your choices in data cleaning and preprocessing
-  - Write a short section that discusses the dataset stats (here you can recycle the work you did for Project Assignment A)
-3. Theory. Which theoretical tools did you use? 
-  - Describe which machine learning tools you use and why the tools you've chosen are right for the problem you're solving. 
-  - Talk about your model selection. How did you split the data in to test/training. Did you use cross validation?
-  - Explain the model performance. How did you measure it? Are your results what you expected?
+  - Write a short section that discusses the dataset stats, containing key points/plots from your exploratory data analysis.
+3. Genre. Which genre of data story did you use?
+  - Which tools did you use from each of the 3 categories of *Visual Narrative* (Figure 7 in Segal and Heer). Why?
+  - Which tools did you use from each of the 3 categories of *Narrative Structure* (Figure 7 in Segal and Heer). Why?
 4. Visualizations
   - Explain the visualizations you've chosen. 
   - Why are they right for the story you want to tell?
