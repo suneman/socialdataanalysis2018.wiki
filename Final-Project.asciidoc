@@ -52,16 +52,15 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 > 
 
 
-#### Project Assignment B [IMPORTANT - PART BELOW NOT UPDATED FOR 2018 EDITION]
+#### Project Assignment B 
 
 The deliverables for the Final project will be
 
-* **A website**. The website should contain your analysis, it should tell the story about the data that you're interested in getting across. The website should not be technical, but rather aim at using visualization and explanation to get your insights across to a non-scientific reader.
-* **An explainer Notebook**. The Notebook should contain all the behind the scenes stuff, details on the dataset, why you've selected these particular visualizations, explanations of your machine learning methodology, etc. You should link to the book from the site. 
+* **A data story**. The story should be a single page, containing interactive visualizations (or a single large interactive visualization) to let the reader explore the data that you're interested in getting across, using the theory we have learned during the lectures (overview first, details on demand, etc). Your analysis behind the scenes can be technical and as advanced as you like, but the story itself should not be technical, but rather aim at using visualization and explanation to get your data driven insights across to a non-scientific reader.
+* **An explainer page**. From the main viz-page there should be a link to a simple page, which contains all the *behind the scenes* stuff, details on the dataset, why you've selected this story genre, explanations of your data analysis methodology, etc. 
 
-The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper.
 
-##### More about the website
+##### More about the data story
 
 The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the _Explainer Notebook_ (the purpose of the notebook is to provide additional details for interested readers). Here are some requirements
 
