@@ -4,11 +4,11 @@ This page contains information about the final project.
 One important thing is (of course) when the various assignments are due. Below is an overview
 
 * Project Assignment A
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: April 16th, 2018, 23:55.
+  - *Peergrading due*: April 23rd, 2018, 23:55.
 * Project Assignment B
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: May 14th, 2018, 23:55
+  - *Peergrading due*: May 21st, 2018, 23:55
 
 ## Project Assignments Overview 
 
