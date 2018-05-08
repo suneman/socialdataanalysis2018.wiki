@@ -110,4 +110,4 @@ Some additional notes:
 
 ### Handing in Project Assignment B
 * Simply add the link to your page to http://peergrade.io
-* **VERY IMPORTANT**!! The page should contain a link to a GitHub Repo with your code for the data story page *and* explainer notebook. The reason is that GitHub is automatically time-stamped, so that way we can check that you haven't altered the page after the hand-in time.
+* **VERY IMPORTANT**!! The page should contain a link to a GitHub Repo with your code for the data story page *and* explainer page. The reason is that GitHub is automatically time-stamped, so that way we can check that you haven't altered the page after the hand-in time.
