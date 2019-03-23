@@ -57,6 +57,7 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 The deliverables for the Final project will be
 
 * **A data story**. The story should be a single page, containing interactive visualizations (or a single large interactive visualization) to let the reader explore the data that you're interested in getting across, using the theory we have learned during the lectures (overview first, details on demand, etc). Your analysis behind the scenes can be technical and as advanced as you like, but the story itself should not be technical, but rather aim at using visualization and explanation to get your data driven insights across to a non-scientific reader.
+
 * **An explainer page**. From the main viz-page there should be a link to a simple page, which contains all the *behind the scenes* stuff, details on the dataset, why you've selected this story genre, explanations of your data analysis methodology, etc. 
 
 
